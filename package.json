@@ -64,7 +64,7 @@
     "react-focus-on": "^3.10.2",
     "react-otp-input": "^3.1.1",
     "scroll-into-view-if-needed": "^3.1.0",
-    "storybook": "^10.1.11",
+    "storybook": "^11.0.2",
     "use-cursor": "^1.2.3"
   },
   "devDependencies": {
