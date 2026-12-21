@@ -134,7 +134,7 @@
     "react": "^19.2.3",
     "react-dom": "^19.2.3",
     "react-router-dom": "^7.18.4",
-    "rollup": "^4.55.1",
+    "rollup": "^5.0.2",
     "rollup-plugin-peer-deps-external": "^2.2.4",
     "rollup-plugin-scss": "^4.0.1",
     "sass": "^1.97.2",
